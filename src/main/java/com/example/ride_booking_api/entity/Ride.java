@@ -20,7 +20,7 @@ public class Ride {
     private String vehicleType; // e.g., "Sedan", "SUV"
     private int price;
     private String status;
-
+    private String age;
     // e.g., "AVAILABLE", "BOOKED"
 
 }
